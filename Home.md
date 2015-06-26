@@ -7,3 +7,14 @@
 * Tomáš Schmidl - Databáza, Schema, Pomoc s GUI
 * Eva Šmijáková - Grafické rozhraní
 * Martina Minátová, Benjamin Varga - Zpracování dat z API, transformace do schématu, Autentizace
+
+### Dokumentace:
+* Tomáš Schmidl - [DocBook](https://github.com/Jadro007/BarUTomaDataAnalyst/blob/master/docbook/410087.pdf)
+* Eva Šmijáková -  [DocBook] (https://github.com/Jadro007/BarUTomaDataAnalyst/blob/master/docbook/433478.pdf)
+* Martina Minátová - [DocBook] (https://github.com/Jadro007/BarUTomaDataAnalyst/blob/master/docbook/422188.pdf)
+* Benjamin Varga - [DocBook] (https://github.com/Jadro007/BarUTomaDataAnalyst/blob/master/docbook/410371.pdf)
+* [prezentace] (https://github.com/Jadro007/BarUTomaDataAnalyst/blob/master/docbook/prezentace.pdf) 
+* JavaDoc dokumentaci lze nalézt ve složce _docbook/javadoc_.
+
+### Orientace:
+Vygenerový jar soubor i se všemi knihovnami a resources lze nalézt ve složce _jar_ v archivu _BarUTomaDataAnalyst.zip_. Po vyextrahování se program spouští přes _BarUTomaDataAnalyst.jar_. 
